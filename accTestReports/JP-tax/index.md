@@ -1,3 +1,3 @@
 
-[HOT010_3.0_PL_FY2025-2026.csv](./HOT010_3.0_PL_FY2025-2026.csv)
-[data-HOT010_3.0_FY2025-2026_asset.csv](data-HOT010_3.0_FY2025-2026_asset.csv)
+- [HOT010_3.0_PL_FY2025-2026.csv](./HOT010_3.0_PL_FY2025-2026.csv)
+- [data-HOT010_3.0_FY2025-2026_asset.csv](data-HOT010_3.0_FY2025-2026_asset.csv)
